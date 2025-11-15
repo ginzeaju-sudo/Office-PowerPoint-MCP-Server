@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "description": "Configuration for PowerPoint Agent",
+  "default_settings": {
+    "max_slides": 20,
+    "min_slides": 3,
+    "optimal_bullet_points": 5,
+    "max_bullet_points": 7,
+    "title_font_size": 44,
+    "content_font_size": 18,
+    "bullet_font_size": 16
+  },
+  "content_types": {
+    "business": {
+      "description": "Business presentations, reports, proposals",
+      "preferred_color_schemes": ["modern_blue", "corporate_gray"],
+      "preferred_templates": ["title_slide", "key_metrics_dashboard", "two_column_text", "chart_comparison"],
+      "style": "professional"
+    },
+    "educational": {
+      "description": "Educational content, training, tutorials",
+      "preferred_color_schemes": ["elegant_green", "modern_blue"],
+      "preferred_templates": ["title_slide", "text_with_image", "process_flow", "agenda_slide"],
+      "style": "clear"
+    },
+    "creative": {
+      "description": "Creative presentations, portfolios, pitches",
+      "preferred_color_schemes": ["warm_red", "modern_blue"],
+      "preferred_templates": ["title_slide", "full_image_slide", "quote_testimonial", "before_after_comparison"],
+      "style": "dynamic"
+    },
+    "technical": {
+      "description": "Technical documentation, architecture, specifications",
+      "preferred_color_schemes": ["corporate_gray", "modern_blue"],
+      "preferred_templates": ["title_slide", "two_column_text", "data_table_slide", "process_flow"],
+      "style": "detailed"
+    }
+  },
+  "slide_templates_mapping": {
+    "title": ["title_slide"],
+    "content": ["text_with_image", "two_column_text", "three_column_layout"],
+    "metrics": ["key_metrics_dashboard"],
+    "comparison": ["before_after_comparison", "chart_comparison"],
+    "process": ["process_flow", "timeline_slide"],
+    "data": ["data_table_slide", "chart_comparison"],
+    "team": ["team_introduction"],
+    "quote": ["quote_testimonial"],
+    "section": ["chapter_intro"],
+    "closing": ["thank_you_slide"]
+  },
+  "color_schemes": {
+    "modern_blue": {
+      "name": "Modern Blue",
+      "description": "Microsoft-inspired professional theme",
+      "use_cases": ["business", "corporate", "professional"]
+    },
+    "corporate_gray": {
+      "name": "Corporate Gray",
+      "description": "Professional grayscale with blue accents",
+      "use_cases": ["business", "technical", "formal"]
+    },
+    "elegant_green": {
+      "name": "Elegant Green",
+      "description": "Forest green with cream accents",
+      "use_cases": ["educational", "environmental", "growth"]
+    },
+    "warm_red": {
+      "name": "Warm Red",
+      "description": "Deep red with orange and yellow highlights",
+      "use_cases": ["creative", "energetic", "bold"]
+    }
+  }
+}
